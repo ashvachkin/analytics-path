@@ -26,3 +26,17 @@ desktop.ini
 # Большие данные и выгрузки (класть в data/raw, в репозиторий не попадают)
 data/raw/
 *.parquet
+
+# Локальные материалы обучения, вложения и черновики анкет
+/.codex-attachments/
+/local-study/
+/1.ipynb
+/AGENTS.md
+/LEARNING_PROGRESS.md
+/STUDY_WORKFLOW.md
+/data/missions.csv
+/docs/claude-import/
+/docs/gear-games-anketa.txt
+/docs/plans/block-02.md
+/docs/plans/invoice-reconciliation.md
+/docs/progress/

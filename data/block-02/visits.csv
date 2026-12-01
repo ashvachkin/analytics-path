@@ -1,0 +1,9 @@
+visit_id,patient_id,status,visit_date,amount
+301,44,completed,04.11.2026,1200
+302,45,cancelled,04.11.2026,0
+303,44,completed,15.11.2026,не указано
+304,46,completed,16.11.2026,800
+304,46,completed,16.11.2026,800
+305,47,completed,31.11.2026,1600
+306,48,completed,20.11.2026,-50
+307,49,scheduled,21.11.2026,500
