@@ -30,7 +30,6 @@ data/raw/
 # Локальные материалы обучения, вложения и черновики анкет
 /.codex-attachments/
 /local-study/
-/1.ipynb
 /AGENTS.md
 /LEARNING_PROGRESS.md
 /STUDY_WORKFLOW.md
